@@ -2,13 +2,14 @@
 
 ## Project Overview
 
+This project is an **electronics e-commerce platform** (phones, PCs, accessories, etc.) implemented using a **microservices architecture** based on **Spring Boot** and an **Angular frontend**.
+
+The system is designed to be **scalable, resilient, secure, and observable**, integrating service discovery, API gateway, authentication with Keycloak, asynchronous messaging, circuit breakers, and centralized monitoring.
+
 <p align="center">
   <img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/3f5e3dc7-f5f7-4615-9d70-fb3dc93e1849" />
 </p>
 
-This project is an **electronics e-commerce platform** (phones, PCs, accessories, etc.) implemented using a **microservices architecture** based on **Spring Boot** and an **Angular frontend**.
-
-The system is designed to be **scalable, resilient, secure, and observable**, integrating service discovery, API gateway, authentication with Keycloak, asynchronous messaging, circuit breakers, and centralized monitoring.
 
 ---
 
